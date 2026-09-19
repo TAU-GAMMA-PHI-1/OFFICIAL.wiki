@@ -1,1 +1,1 @@
-Welcome to the TAU-GAMMA-PHI wiki! pedia 
+Welcome to the TAU GAMMA PHI  wiki pedia
